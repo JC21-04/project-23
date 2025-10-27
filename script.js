@@ -1,4 +1,8 @@
-let isDoll = true; // Track current state
+let isDoll = true;
+
+// Preload bouquet image
+const preloadBouquet = new Image();
+preloadBouquet.src = "bouquet.png";
 
 function transform() {
   const img = document.getElementById("crochet");
